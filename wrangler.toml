@@ -1,0 +1,15 @@
+name = "amirtel"
+compatibility_date = "2025-11-14"
+
+[build]
+command = "pip install -r requirements.txt"
+
+[functions]
+directory = "functions"
+
+[vars]
+BOT_TOKEN = ""
+CHANNEL_ID = ""
+
+[env.production]
+name = "amirtel-prod"
